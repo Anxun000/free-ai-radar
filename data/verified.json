@@ -440,5 +440,56 @@
    "vision": true
   },
   "verified_at": "2026-11-15T09:07:17+00:00"
+ },
+ "openrouter::recursive/flint-v1.1:free": {
+  "model": "recursive/flint-v1.1:free",
+  "platform": "openrouter",
+  "chat": true,
+  "tools": true,
+  "vision": false,
+  "tested": {
+   "chat": true,
+   "tools": true,
+   "vision": true
+  },
+  "declared": {
+   "tools": true,
+   "vision": false
+  },
+  "verified_at": "2026-12-06T10:10:43+00:00"
+ },
+ "openrouter::~recursive/flint-latest:free": {
+  "model": "~recursive/flint-latest:free",
+  "platform": "openrouter",
+  "chat": true,
+  "tools": true,
+  "vision": false,
+  "tested": {
+   "chat": true,
+   "tools": true,
+   "vision": true
+  },
+  "declared": {
+   "tools": true,
+   "vision": false
+  },
+  "verified_at": "2026-12-06T10:11:13+00:00"
+ },
+ "openrouter::stealth/tinsel-alpha": {
+  "model": "stealth/tinsel-alpha",
+  "platform": "openrouter",
+  "chat": false,
+  "tools": true,
+  "vision": true,
+  "tested": {
+   "chat": false,
+   "tools": true,
+   "vision": true
+  },
+  "declared": {
+   "tools": true,
+   "vision": true
+  },
+  "verified_at": "2026-12-06T10:11:24+00:00"
  }
 }

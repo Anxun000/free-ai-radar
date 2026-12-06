@@ -1,17 +1,41 @@
 {
- "probed_at": "2026-11-29T10:07:34+00:00",
+ "probed_at": "2026-12-06T10:10:11+00:00",
  "counts": {
-  "callable": 9,
+  "callable": 11,
   "agentic_only": 0,
   "congested": 2,
   "not_chat": 2,
-  "error": 0
+  "error": 1
  },
  "results": {
-  "baidu/ernie-5.5-flash-preview:free": {
+  "stealth/tinsel-alpha": {
    "verdict": "callable",
    "http": 200,
    "message": "",
+   "name": "Tinsel Alpha"
+  },
+  "~recursive/flint-latest:free": {
+   "verdict": "callable",
+   "http": 200,
+   "message": "",
+   "name": "Recursive: Flint Latest (free)"
+  },
+  "recursive/flint-v1.1:free": {
+   "verdict": "callable",
+   "http": 200,
+   "message": "",
+   "name": "Recursive: Flint 1.1 (free)"
+  },
+  "scaledown/toolcall:free": {
+   "verdict": "error",
+   "http": 400,
+   "message": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",
+   "name": "ScaleDown: Toolcall (free)"
+  },
+  "baidu/ernie-5.5-flash-preview:free": {
+   "verdict": "congested",
+   "http": 429,
+   "message": "Provider returned error",
    "name": "Baidu: ERNIE-5.5-Flash-Preview (free)"
   },
   "liquid/lfm-3-1.7b:free": {
@@ -25,12 +49,6 @@
    "http": 200,
    "message": "",
    "name": "Particle AI: Particle-1 (free)"
-  },
-  "recursive/flint-v1.0:free": {
-   "verdict": "callable",
-   "http": 200,
-   "message": "",
-   "name": "Recursive: Flint (free)"
   },
   "nvidia/nemotron-3.5-super-vl:free": {
    "verdict": "callable",
@@ -63,9 +81,9 @@
    "name": "Google: Gemma 4 26B A4B  (free)"
   },
   "google/gemma-4-31b-it:free": {
-   "verdict": "congested",
-   "http": 429,
-   "message": "Provider returned error",
+   "verdict": "callable",
+   "http": 200,
+   "message": "",
    "name": "Google: Gemma 4 31B (free)"
   },
   "google/lyria-3-pro-preview": {
