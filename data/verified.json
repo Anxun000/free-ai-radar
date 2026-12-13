@@ -491,5 +491,22 @@
    "vision": true
   },
   "verified_at": "2026-12-06T10:11:24+00:00"
+ },
+ "openrouter::meta/muse-ember-1.1:free": {
+  "model": "meta/muse-ember-1.1:free",
+  "platform": "openrouter",
+  "chat": true,
+  "tools": false,
+  "vision": true,
+  "tested": {
+   "chat": true,
+   "tools": true,
+   "vision": true
+  },
+  "declared": {
+   "tools": true,
+   "vision": true
+  },
+  "verified_at": "2026-12-13T15:50:30+00:00"
  }
 }

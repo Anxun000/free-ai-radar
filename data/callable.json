@@ -1,18 +1,18 @@
 {
- "probed_at": "2026-12-06T10:10:11+00:00",
+ "probed_at": "2026-12-13T15:50:00+00:00",
  "counts": {
   "callable": 11,
   "agentic_only": 0,
-  "congested": 2,
+  "congested": 0,
   "not_chat": 2,
   "error": 1
  },
  "results": {
-  "stealth/tinsel-alpha": {
+  "meta/muse-ember-1.1:free": {
    "verdict": "callable",
    "http": 200,
    "message": "",
-   "name": "Tinsel Alpha"
+   "name": "Meta: Muse Ember 1.1 (free)"
   },
   "~recursive/flint-latest:free": {
    "verdict": "callable",
@@ -32,23 +32,11 @@
    "message": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",
    "name": "ScaleDown: Toolcall (free)"
   },
-  "baidu/ernie-5.5-flash-preview:free": {
-   "verdict": "congested",
-   "http": 429,
-   "message": "Provider returned error",
-   "name": "Baidu: ERNIE-5.5-Flash-Preview (free)"
-  },
   "liquid/lfm-3-1.7b:free": {
    "verdict": "callable",
    "http": 200,
    "message": "",
    "name": "LiquidAI: LFM3-1.7B (free)"
-  },
-  "particle-ai/particle-1:free": {
-   "verdict": "callable",
-   "http": 200,
-   "message": "",
-   "name": "Particle AI: Particle-1 (free)"
   },
   "nvidia/nemotron-3.5-super-vl:free": {
    "verdict": "callable",
@@ -75,9 +63,9 @@
    "name": "NVIDIA: Nemotron 3 Nano Omni (free)"
   },
   "google/gemma-4-26b-a4b-it:free": {
-   "verdict": "congested",
-   "http": 429,
-   "message": "Provider returned error",
+   "verdict": "callable",
+   "http": 200,
+   "message": "",
    "name": "Google: Gemma 4 26B A4B  (free)"
   },
   "google/gemma-4-31b-it:free": {
