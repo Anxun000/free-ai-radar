@@ -1,11 +1,11 @@
 {
- "probed_at": "2026-12-20T07:51:56+00:00",
+ "probed_at": "2026-12-27T08:35:38+00:00",
  "counts": {
-  "callable": 7,
+  "callable": 8,
   "agentic_only": 0,
   "congested": 5,
   "not_chat": 3,
-  "error": 3
+  "error": 2
  },
  "results": {
   "prime-intellect/intellect-4:free": {
@@ -19,12 +19,6 @@
    "http": null,
    "message": "输出模态：text, audio（需专用接口）",
    "name": "Google: Lyria 4"
-  },
-  "scaledown/toolcall-fast:free": {
-   "verdict": "error",
-   "http": 400,
-   "message": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",
-   "name": "ScaleDown: Toolcall Fast (free)"
   },
   "~recursive/flint-latest:free": {
    "verdict": "callable",
@@ -49,6 +43,12 @@
    "http": 200,
    "message": "",
    "name": "LiquidAI: LFM3-1.7B (free)"
+  },
+  "particle-ai/particle-1:free": {
+   "verdict": "callable",
+   "http": 200,
+   "message": "",
+   "name": "Particle AI: Particle-1 (free)"
   },
   "nvidia/nemotron-3.5-super-vl:free": {
    "verdict": "callable",
@@ -76,7 +76,7 @@
   },
   "nvidia/nemotron-3-ultra-550b-a55b:free": {
    "verdict": "error",
-   "http": 400,
+   "http": 404,
    "message": "Provider returned error",
    "name": "NVIDIA: Nemotron 3 Ultra (free)"
   },
